@@ -18,17 +18,17 @@
     "serve": "npm run build && serve public -l 3000 --cors"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
-    "prettier": "3.9.10",
-    "sass": "1.106.1",
+    "@types/node": "24.19.5",
+    "prettier": "3.10.3",
+    "sass": "1.109.0",
     "ts-node": "10.9.2",
-    "typescript": "7.0.2",
-    "vite": "8.3.6",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
     "vite-plugin-css-injected-by-js": "5.0.3",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   },
   "dependencies": {
-    "serve": "14.2.7"
+    "serve": "14.2.8"
   },
   "overrides": {
     "brace-expansion@1": "1.1.21",
@@ -37,7 +37,7 @@
     "brace-expansion@5": "5.0.12",
     "js-yaml@3": "3.15.2",
     "js-yaml@4": "4.3.2",
-    "fast-uri@3": "3.1.8",
+    "fast-uri@3": "3.1.9",
     "compression": "1.8.2"
   }
 }

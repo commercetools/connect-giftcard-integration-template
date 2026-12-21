@@ -22,20 +22,20 @@
     "npm": ">=11.0.0"
   },
   "dependencies": {
-    "@commercetools-backend/loggers": "27.15.0",
-    "@commercetools/connect-payments-sdk": "1.6.1",
-    "@fastify/autoload": "6.5.1",
-    "@fastify/cors": "11.3.1",
-    "@fastify/formbody": "9.0.1",
-    "@fastify/http-proxy": "11.6.5",
-    "@fastify/request-context": "7.0.5",
-    "@fastify/static": "10.1.7",
-    "@fastify/type-provider-typebox": "6.3.0",
+    "@commercetools-backend/loggers": "27.20.1",
+    "@commercetools/connect-payments-sdk": "1.8.0",
+    "@fastify/autoload": "6.6.0",
+    "@fastify/cors": "11.4.3",
+    "@fastify/formbody": "9.0.2",
+    "@fastify/http-proxy": "11.7.2",
+    "@fastify/request-context": "7.0.6",
+    "@fastify/static": "10.1.12",
+    "@fastify/type-provider-typebox": "6.3.1",
     "@sinclair/typebox": "0.34.52",
-    "dotenv": "18.0.9",
-    "fastify": "5.12.7",
+    "dotenv": "18.0.10",
+    "fastify": "5.12.10",
     "fastify-plugin": "6.0.1",
-    "qs": "6.16.1"
+    "qs": "6.17.2"
   },
   "overrides": {
     "lodash": "4.18.1",
@@ -45,30 +45,31 @@
     "brace-expansion@5": "5.0.12",
     "js-yaml@3": "3.15.2",
     "js-yaml@4": "4.3.2",
-    "fast-uri@3": "3.1.8",
-    "fast-uri@4": "4.2.1",
-    "undici": "7.30.0",
+    "fast-uri@3": "3.1.9",
+    "fast-uri@4": "4.2.4",
+    "undici": "7.30.5",
     "nodemon": {
-      "chokidar": "4.0.3"
+      "chokidar": "4.0.3",
+      "minimatch": "11.0.20"
     }
   },
   "devDependencies": {
     "@eslint/eslintrc": "3.3.7",
     "@eslint/js": "10.0.1",
-    "@types/node": "24.19.2",
-    "@typescript-eslint/eslint-plugin": "8.72.0",
-    "@typescript-eslint/parser": "8.72.0",
-    "eslint": "10.13.0",
-    "eslint-config-prettier": "10.1.8",
+    "@types/node": "24.19.5",
+    "@typescript-eslint/eslint-plugin": "8.76.0",
+    "@typescript-eslint/parser": "8.76.0",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-unused-imports": "4.4.1",
-    "globals": "17.13.0",
-    "msw": "3.0.3",
+    "globals": "17.15.0",
+    "msw": "3.0.13",
     "node-fetch": "3.3.2",
     "nodemon": "3.1.14",
-    "prettier": "3.9.10",
+    "prettier": "3.10.3",
     "ts-node": "10.9.2",
     "typescript": "6.0.3",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
