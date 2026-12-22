@@ -29,7 +29,7 @@
     "@fastify/formbody": "9.0.2",
     "@fastify/http-proxy": "11.7.2",
     "@fastify/request-context": "7.0.6",
-    "@fastify/static": "10.1.12",
+    "@fastify/static": "11.0.0",
     "@fastify/type-provider-typebox": "6.3.1",
     "@sinclair/typebox": "0.34.52",
     "dotenv": "18.0.10",
